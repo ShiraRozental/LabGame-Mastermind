@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LabGame</title>
+    <link rel="icon" type="image/png" href="../images/favicon.png">
+    <link rel="stylesheet" href="../css/home_css.css" />
+  </head>
+  <body>
+    <section></section>
+    <section>
+      <div>
+        <img id="swapping-image" src="../images/LabGame1.png" alt="LabGame" class="logo" />
+      </div>
+      <div class="container">
+        <input id="player-name" type="text" placeholder="הקש שם" />
+
+        <div>רמת קושי</div>
+        <div class="difficulty-buttons">
+          <button data-level="קל">קל</button>
+          <button data-level="בינוני">בינוני</button>
+          <button data-level="קשה">קשה</button>
+        </div>
+
+        <div id="trans">הוראות המשחק</div>
+        <button class="instructions-btn"></button>
+      </div>
+      <button class="play-btn">
+        <img src="../images/button-play.png" />
+      </button>
+    </section>
+    <section>
+      <div id="hidden-div" class="game-instructions container">
+        <h2>🧪!ברוכה הבאה למעבדת הצבעים </h2>
+        <p> !המדענים צריכים אותך – והזמן אוזל</p>
+
+        <p>
+          🔍 <strong>:המשימה שלך</strong><br />
+          מולך מספר מבחנות תמיסה צבעוניות.<br />
+          !ואת צריכה לגלות את הנוסחה המנצחת<br />
+          לחצי על המבחנות שלדעתך מרכיבות את הנוסחה<br />
+           ומיד המבחנה הגדולה תתמלא בתמיסה המתאימה
+        </p>
+        <p>
+          📊 <strong>:בסיום כל ניסיון</strong><br />
+          תקבלי <span class="highlight">פידבק חכם</span> בטבלת הניחושים – תגלי כמה
+          צבעים במקום הנכון וכמה לא.<br />
+        </p>
+
+        <p>
+          ⏳ <strong>!יש לך 8 ניסיונות בלבד</strong><br />
+          !הצלחת <span class="success">?קונפטי, ניצחון, ומדליית כבוד</span
+          ><br />
+          לא הצלחת?  לא נורא – תמיד אפשר לנסות שוב.
+        </p>
+      </div>
+    </section>
+    <script src="../js/home.js"> </script>
+  </body>
+</html>

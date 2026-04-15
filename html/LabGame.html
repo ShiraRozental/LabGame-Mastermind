@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>LabGame</title>
+    <link rel="icon" type="image/png" href="../images/favicon.png">
+    <link rel="stylesheet" href="../css/LabCss.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="top-nav">
+        <div></div>
+        <div>
+          <div id="stars-container"></div>
+        </div>
+        <div></div>
+        <div><div id="timer">00:00</div></div>
+        <div></div>
+
+      </div>
+    </header>
+    <main>
+      <section id="guesses-section">
+        <div id="errorsTable">
+          <div id="header">
+            <div>טבלת ניחושים</div>
+            <div id="count-guess">0/8</div>
+          </div>
+        </div>
+      </section>
+      <section id="tube-section">
+       
+       <div id="con">
+        <div class="container">
+          <div id="img_tube" class="layer1">
+            <img src="../images/test-tube.png" />
+          </div>
+
+          <div class="tube layer2">
+            <div class="part">
+              <div class="fill" id="fill-bar5"></div>
+            </div>
+            <div class="part">
+              <div class="fill" id="fill-bar4"></div>
+            </div>
+            <div class="part">
+              <div class="fill" id="fill-bar3"></div>
+            </div>
+            <div class="part">
+              <div class="fill" id="fill-bar2"></div>
+            </div>
+            <div class="part bottom" id="bottom-part">
+              <div class="fill" id="fill-bar1"></div>
+            </div>
+          </div>
+        </div>
+        <div class="button-row" id="buttonContainer"></div>
+
+        <button id="checkButton" class="button-with-image">בדוק פורמולה</button>
+
+       </div>
+        
+       <div id="hidden-div" class="game-instructions container-ins">
+        <h2>🧪!ברוכה הבאה למעבדת הצבעים </h2>
+        <p> !המדענים צריכים אותך – והזמן אוזל</p>
+
+        <p>
+          🔍 <strong>:המשימה שלך</strong><br />
+          מולך מספר מבחנות תמיסה צבעוניות.<br />
+          !ואת צריכה לגלות את הנוסחה המנצחת<br />
+          לחצי על המבחנות שלדעתך מרכיבות את הנוסחה<br />
+           ומיד המבחנה הגדולה תתמלא בתמיסה המתאימה
+        </p>
+        <p>
+          📊 <strong>:בסיום כל ניסיון</strong><br />
+          תקבלי <span class="highlight">פידבק חכם</span> בטבלת הניחושים – תגלי כמה
+          צבעים במקום הנכון וכמה לא.<br />
+        </p>
+
+        <p>
+          ⏳ <strong>!יש לך 8 ניסיונות בלבד</strong><br />
+          !הצלחת <span class="success">?קונפטי, ניצחון, ומדליית כבוד</span
+          ><br />
+          לא הצלחת?  לא נורא – תמיד אפשר לנסות שוב.
+        </p>
+      </div>
+      </section>
+      <section id="right-panel">
+        <button id="instruction"></button>
+        <button id="home"></button>
+        <button id="music"></button>
+      </section>
+    </main>
+
+    <footer></footer>
+
+    <div id="overlay"></div>
+
+    <canvas id="confetti-canvas"></canvas>
+
+    <div id="win-window">
+      <h1 id="winH">ניצחת!</h1>
+      <p id="attempts-text">ניצחת אחרי 8 ניסיונות</p>
+      <p id="time-text">זמן: 2:03</p>
+      <button id="btn-close">למשחק חדש</button>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="../js/gameJS.js"></script>
+  </body>
+</html>

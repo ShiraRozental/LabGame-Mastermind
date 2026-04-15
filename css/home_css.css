@@ -1,0 +1,240 @@
+@font-face {
+  font-family: "FredokaSC";
+  src: url("../fonts/Fredoka_SemiCondensed-Light.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: "FredokaSC", sans-serif;
+  overflow: hidden; 
+  margin: 0;
+  padding: 0;
+
+
+}
+
+html, body {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden; 
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url("../images/background_game.png");
+  background-size: cover;
+  background-position: center;
+  max-height: 100vh;
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-evenly;
+  align-items: stretch;
+  background-repeat: no-repeat;
+}
+
+section {
+  height: 100vh;  
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  gap: 1vh;
+  padding: 1vh;
+  flex: 1
+}
+
+.container {
+  margin-top: 0;
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 20px;
+  padding: 1.5vh;
+  width: 80%;
+  max-width: 500px;
+  text-align: center;
+  backdrop-filter: blur(2px);
+}
+
+.logo {
+  width: 80%;
+  display: block;
+  margin-bottom: 0;
+  object-fit: contain;
+  height: auto;
+  margin: auto;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 1vh;
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  border: none;
+  border-radius: 10px;
+  text-align: center;
+
+
+}
+
+.difficulty-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.difficulty-buttons button {
+  flex: 1;
+  margin: 0 5px;
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 10px;
+  border: 2px solid #888;
+  background-color: white;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.difficulty-buttons button.active {
+  background-color: #9c27b0;
+  color: white;
+  border-color: #9c27b0;
+}
+
+.instructions-btn {
+  background: url("../images/button-start2.png") no-repeat center center;
+  background-size: contain;
+  width: 60px;
+  height: 60px;
+  border: none;
+  margin: 0 auto;
+  display: block;
+  animation: pulse 2s infinite;
+  cursor: pointer;
+
+}
+
+#trans {
+  margin-top: 10px;
+}
+
+.play-btn {
+  height: 100px;
+  width: 100px;
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 20%;
+  backdrop-filter: blur(2px);
+  text-align: center;
+  border: none;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.play-btn img {
+  width: 100%;
+  transition: transform 0.3s ease;
+}
+
+.play-btn:hover img {
+  transform: scale(1.2);
+}
+
+.instruc {
+  height: 90vh;
+  margin: 10px;
+}
+
+.game-instructions {
+  overflow: hidden;
+  transform: translateX(-100%);
+  opacity: 0;
+  transition: transform 0.5s ease, opacity 0.5s ease;
+}
+.game-instructions.show {
+  transform: translateX(0);
+  opacity: 1;
+}
+
+.game-instructions h2 {
+  color: #d402f9;
+  text-shadow: 2px 2px 6px #7372727a;
+  margin-bottom: 16px;
+}
+
+.game-instructions strong {
+  color: #045e88;
+}
+
+.game-instructions .highlight {
+  color: #d102df;
+  font-weight: bold;
+}
+
+.game-instructions .success {
+  color: #4b0353;
+  font-weight: bold;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+}
+
+@media (max-width: 760px) {
+  .container {
+    width: 90%;
+    padding: 2vh 3vw;
+  }
+
+  .logo {
+    max-width: 80%;
+  }
+
+  body {
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    overflow-y: auto;
+  }
+
+  section {
+    width: 100vw;
+    height: auto;
+    flex: none;
+    padding: 2vh 4vw;
+  }
+
+  
+  input[type="text"],
+  .difficulty-buttons button {
+    font-size: 1rem;
+    padding: 1vh;
+  }
+
+  .play-btn,
+  .instructions-btn {
+    width: 20%;
+  }
+
+  .game-instructions {
+    font-size: 1rem;
+    padding: 1vh;
+  }
+
+  .game-instructions h2 {
+    font-size: 1.3rem;
+  }
+
+  #hidden-div {
+    max-height: 60vh;
+    overflow-y: auto;
+  }
+}

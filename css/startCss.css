@@ -1,0 +1,77 @@
+@font-face {
+  font-family: "FredokaSC";
+  src: url("../fonts/Fredoka_SemiCondensed-Light.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "FredokaSC", sans-serif;
+}
+
+
+html,
+body {
+  height: 100%;
+  font-family: sans-serif;
+  background-image: url("../images/background_start.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.center-wrapper {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+#image-box img {
+  width: 600px;
+  height: auto;
+  border-radius: 16px;
+  transition: 0.3s;
+}
+
+.custom-button {
+  width: 300px;
+  height: 100px;
+  background: none;
+  padding: 0;
+  border: none;
+
+  background-image: url("../images/button-start.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+
+  cursor: pointer;
+
+  animation: pulse 2s infinite;
+
+  color: transparent;
+  outline: none;
+}
+
+.custom-button:hover {
+  transform: scale(1.05);
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
